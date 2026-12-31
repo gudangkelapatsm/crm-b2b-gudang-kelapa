@@ -7,11 +7,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "0265329797",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Horison Tasikmalaya",
@@ -21,11 +23,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081122331077",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Aston Inn Tasikmalaya",
@@ -35,11 +39,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "02652330330",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Grand Metro Hotel Tasikmalaya",
@@ -53,7 +59,9 @@
     "qty": 0,
     "price": 0,
     "notes": "Prospek dari direktori publik; konfirmasi PIC purchasing dan kebutuhan produk. Prioritas sementara; listing lama perlu cek ulang.",
-    "priority": "B"
+    "priority": "B",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Alhambra Hotel & Convention",
@@ -63,11 +71,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "02652332000",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Cordela Suites Tasikmalaya",
@@ -81,7 +91,9 @@
     "qty": 0,
     "price": 0,
     "notes": "Prospek dari direktori publik; konfirmasi PIC purchasing dan kebutuhan produk. Prioritas sementara; listing lama perlu cek ulang.",
-    "priority": "B"
+    "priority": "B",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Harmoni Hotel",
@@ -95,7 +107,9 @@
     "qty": 0,
     "price": 0,
     "notes": "Prospek dari direktori publik; konfirmasi PIC purchasing dan kebutuhan produk. Prioritas sementara; listing lama perlu cek ulang.",
-    "priority": "B"
+    "priority": "B",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Kampung Kecil Tasikmalaya",
@@ -109,7 +123,9 @@
     "qty": 0,
     "price": 0,
     "notes": "Prospek dari direktori publik; konfirmasi PIC purchasing dan kebutuhan produk. Prioritas sementara; listing lama perlu cek ulang.",
-    "priority": "B"
+    "priority": "B",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Rumah Makan Saung Ranggon",
@@ -123,7 +139,9 @@
     "qty": 0,
     "price": 0,
     "notes": "Prospek dari direktori publik; konfirmasi PIC purchasing dan kebutuhan produk. Prioritas sementara; listing lama perlu cek ulang.",
-    "priority": "B"
+    "priority": "B",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "The Island Court",
@@ -133,11 +151,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085121350048",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Padel Well",
@@ -147,11 +167,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081228228519",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Circle Social Club",
@@ -161,11 +183,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08131688200",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Main Padel Tasik",
@@ -175,11 +199,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081125559595",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "The Warehouse Padel Court",
@@ -189,11 +215,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085353474984",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "INVITY Padel & Pickleball Court",
@@ -203,11 +231,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08139849975",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "For You Padel",
@@ -217,11 +247,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "0811212300",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Eksdi Padel",
@@ -231,11 +263,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08132314141",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "La Casa Padel",
@@ -245,11 +279,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085169686667",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "PADEL d'GANG Tasikmalaya",
@@ -259,11 +295,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082211009959",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Permata Padel Club",
@@ -273,11 +311,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "087870707545",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Vamos Padel Club",
@@ -287,11 +327,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082312267001",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Awalu Court Club",
@@ -301,11 +343,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081188870235",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Oceano Padel Club",
@@ -315,11 +359,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085196351270",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Maison de la Padel",
@@ -329,11 +375,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08977482361",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "SIRKLE Padel Academy",
@@ -347,7 +395,9 @@
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Castle Padel Club",
@@ -357,11 +407,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085155388181",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Side Plus",
@@ -371,11 +423,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082396387217",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Mutiara Seafood Restaurant",
@@ -385,11 +439,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "0265334151",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Warung DS Singaparna",
@@ -399,11 +455,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "089677812687",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "BINTANG DS Warung Seafood dan Pecel Lele",
@@ -413,11 +471,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085183303306",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Kopi Nako - Tasikmalaya",
@@ -427,11 +487,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081190017678",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Pull and Shot Coffee",
@@ -441,11 +503,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08112245858",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "SATURASA CAFE",
@@ -459,7 +523,9 @@
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Caspia Coffee",
@@ -469,11 +535,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081243519954",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Kopi Siloka - Tarumanegara",
@@ -483,11 +551,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082260295709",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Tekun.id Tasikmalaya",
@@ -497,11 +567,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082215168262",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Narassi Coffee",
@@ -511,11 +583,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "087756781757",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Taruh Coffee Roastery",
@@ -525,11 +599,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081223325665",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "The Gade Coffee & Gold Tasikmalaya",
@@ -539,11 +615,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "081119666628",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "YANG Cafe",
@@ -553,11 +631,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "08112197779",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Soulja - Coffee Service - Tasikmalaya",
@@ -571,7 +651,9 @@
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "PASINI COFFEE",
@@ -585,7 +667,9 @@
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Belum tersedia",
+    "contactSource": ""
   },
   {
     "name": "Hotel Dewi Asri",
@@ -595,11 +679,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "0265545556",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Restoran Saung Singaparna 1",
@@ -609,11 +695,13 @@
     "product": "Keduanya",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085222918738",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "DESIK coffee & eatery",
@@ -623,11 +711,13 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "082119368388",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   },
   {
     "name": "Coffeed-19",
@@ -637,10 +727,12 @@
     "product": "Fresh Coconut Water",
     "status": "Prospek",
     "pic": "",
-    "phone": "",
+    "phone": "085158900671",
     "follow": "",
     "qty": 0,
     "price": 0,
-    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan."
+    "notes": "Listing publik 31-12-2026; prioritas estimasi kecocokan produk. Verifikasi PIC, kontak dan kebutuhan.",
+    "contactStatus": "Listing publik",
+    "contactSource": "Pemetaan listing bisnis publik 31-12-2026"
   }
 ]
